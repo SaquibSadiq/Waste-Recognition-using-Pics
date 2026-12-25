@@ -1,5 +1,5 @@
 # Core Dependencies
-streamlit==1.50.0
+streamlit==1.54.0
 opencv-python==4.12.0.88
 torch==2.9.0+cpu
 torchvision==0.24.0+cpu
